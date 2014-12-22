@@ -12,3 +12,6 @@ G+
 
 Facebook
 * http://pipes.yahoo.com/pipes/pipe.info?_id=2BfvU7FG3RGOhGLpCB2yXQ
+
+Combining Feeds
+* http://www.kunocreative.com/blog/bid/74400/How-to-Combine-Multiple-RSS-Feeds-with-Yahoo-Pipes
