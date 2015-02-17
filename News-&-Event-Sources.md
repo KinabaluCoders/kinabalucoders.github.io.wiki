@@ -17,3 +17,6 @@ Facebook
 
 Combining Feeds
 * http://www.kunocreative.com/blog/bid/74400/How-to-Combine-Multiple-RSS-Feeds-with-Yahoo-Pipes
+
+Holidays in Malaysia
+* https://www.google.com/calendar/feeds/en.malaysia%23holiday%40group.v.calendar.google.com/public/basic
